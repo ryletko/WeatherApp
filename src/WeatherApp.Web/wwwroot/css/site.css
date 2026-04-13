@@ -1,0 +1,7 @@
+body { padding-top: 20px; padding-bottom: 40px; }
+.weather-loading { padding: 40px; font-size: 18px; }
+.current-icon { vertical-align: middle; }
+.hourly-item, .daily-item { text-align: center; padding: 8px; border-right: 1px solid #eee; }
+.hourly-item:last-child, .daily-item:last-child { border-right: 0; }
+.hourly-list { overflow-x: auto; white-space: nowrap; }
+.hourly-list > .hourly-item { display: inline-block; white-space: normal; width: 90px; vertical-align: top; }

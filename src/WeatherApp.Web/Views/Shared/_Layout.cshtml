@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Погода — @ViewData["CityName"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap-3/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="~/css/site.css"/>
+</head>
+<body>
+<div class="container">
+    <header class="page-header"><h1>Погода — @ViewData["CityName"]</h1></header>
+    @RenderBody()
+</div>
+<script src="~/lib/jquery-3/jquery.min.js"></script>
+<script src="~/lib/bootstrap-3/js/bootstrap.min.js"></script>
+<script src="~/js/site.js"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

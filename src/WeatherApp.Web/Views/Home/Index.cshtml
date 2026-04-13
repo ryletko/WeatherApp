@@ -1,0 +1,44 @@
+@{
+    ViewData["Title"] = "Погода";
+}
+
+<div id="weather-root">
+
+    <div class="weather-loading text-center">
+        <p><span class="glyphicon glyphicon-refresh"></span> Загрузка…</p>
+    </div>
+
+    <div class="weather-error alert alert-danger" style="display:none;">
+        <p class="weather-error-message">Не удалось загрузить данные.</p>
+        <button type="button" class="btn btn-primary" id="retry">Повторить</button>
+    </div>
+
+    <div class="weather-content" style="display:none;">
+
+        <section class="weather-current panel panel-default">
+            <div class="panel-heading"><strong>Сейчас</strong></div>
+            <div class="panel-body">
+                <img class="current-icon" src="" alt=""/>
+                <span class="current-temp"></span>&nbsp;°C
+                <span class="current-condition"></span>,
+                влажность <span class="current-humidity"></span>%,
+                ветер <span class="current-wind"></span> км/ч
+            </div>
+        </section>
+
+        <section class="weather-hourly panel panel-default">
+            <div class="panel-heading"><strong>Почасовой прогноз</strong></div>
+            <div class="panel-body">
+                <div class="row hourly-list"></div>
+            </div>
+        </section>
+
+        <section class="weather-daily panel panel-default">
+            <div class="panel-heading"><strong>Прогноз на 3 дня</strong></div>
+            <div class="panel-body">
+                <div class="row daily-list"></div>
+            </div>
+        </section>
+
+    </div>
+</div>
